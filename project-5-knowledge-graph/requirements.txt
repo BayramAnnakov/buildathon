@@ -1,0 +1,15 @@
+streamlit==1.40.0
+neo4j==5.25.0
+openai==1.58.1
+langchain==0.3.17
+langchain-openai==0.3.0
+langchain-community==0.3.14
+pyvis==0.3.2
+python-dotenv==1.0.1
+tiktoken==0.8.0
+beautifulsoup4==4.12.3
+requests==2.32.3
+chardet==5.2.0
+plotly==5.18.0
+streamlit-agraph==0.0.45
+networkx==3.1

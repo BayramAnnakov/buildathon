@@ -1,0 +1,26 @@
+[
+  {
+    "name": "01_homepage",
+    "description": "Welcome screen with feature list",
+    "filename": "01_homepage.png",
+    "timestamp": "2025-08-16T23:01:42.052Z"
+  },
+  {
+    "name": "02_homepage_tablet",
+    "description": "Tablet view",
+    "filename": "02_homepage_tablet.png",
+    "timestamp": "2025-08-16T23:01:42.542Z"
+  },
+  {
+    "name": "03_homepage_mobile",
+    "description": "Mobile view",
+    "filename": "03_homepage_mobile.png",
+    "timestamp": "2025-08-16T23:01:42.608Z"
+  },
+  {
+    "name": "04_sample_selected",
+    "description": "Sample data option selected",
+    "filename": "04_sample_selected.png",
+    "timestamp": "2025-08-16T23:01:43.738Z"
+  }
+]

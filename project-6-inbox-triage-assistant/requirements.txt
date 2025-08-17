@@ -1,0 +1,14 @@
+streamlit
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+openai
+pandas
+numpy
+scikit-learn
+python-dotenv
+plotly
+streamlit-extras
+hdbscan
+umap-learn

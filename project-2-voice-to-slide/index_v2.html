@@ -1,0 +1,1641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Slide Generator - Enhanced UX</title>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 900px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        /* Progress Indicator */
+        .progress-steps {
+            display: flex;
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 10px;
+        }
+
+        .step::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -50%;
+            width: 100%;
+            height: 2px;
+            background: #dee2e6;
+            z-index: 1;
+        }
+
+        .step:last-child::after {
+            display: none;
+        }
+
+        .step.active .step-circle {
+            background: #667eea;
+            color: white;
+            animation: pulse 2s infinite;
+        }
+
+        .step.completed .step-circle {
+            background: #28a745;
+            color: white;
+        }
+
+        .step.completed::after {
+            background: #28a745;
+        }
+
+        .step-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #dee2e6;
+            color: #6c757d;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 5px;
+        }
+
+        .step-label {
+            font-size: 12px;
+            color: #6c757d;
+        }
+
+        .step.active .step-label,
+        .step.completed .step-label {
+            color: #333;
+            font-weight: 500;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(102, 126, 234, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0); }
+        }
+
+        /* Stage Content */
+        .stage-content {
+            padding: 40px;
+            min-height: 400px;
+        }
+
+        .stage {
+            display: none;
+        }
+
+        .stage.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Stage 1: Upload */
+        .upload-area {
+            border: 3px dashed #ddd;
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .upload-area.dragover {
+            border-color: #667eea;
+            background: #f7f8ff;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 10px;
+        }
+
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .btn-danger {
+            background: #e53e3e;
+            color: white;
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+
+        /* Stage 2: Transcript Review */
+        .transcript-box {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .transcript-textarea {
+            width: 100%;
+            min-height: 200px;
+            padding: 15px;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            font-size: 16px;
+            resize: vertical;
+        }
+
+        .transcript-stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            padding: 15px;
+            background: #e9ecef;
+            border-radius: 8px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+
+        /* Stage 3: Generation Options */
+        .option-card {
+            border: 2px solid #dee2e6;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .option-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .option-card.selected {
+            border-color: #667eea;
+            background: #f7f8ff;
+        }
+
+        .option-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .option-description {
+            color: #6c757d;
+            margin-bottom: 10px;
+        }
+
+        .option-time {
+            color: #28a745;
+            font-weight: 500;
+        }
+
+        /* Stage 4: Processing */
+        .processing-animation {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 6px solid #f3f3f3;
+            border-top: 6px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .stage-indicator {
+            margin: 20px 0;
+            padding: 15px;
+            background: #e9ecef;
+            border-radius: 8px;
+        }
+
+        .progress-bar {
+            background: #dee2e6;
+            height: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            height: 100%;
+            transition: width 0.3s ease;
+        }
+
+        /* Stage 5: Results */
+        .slides-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .slide-card {
+            border: 2px solid #dee2e6;
+            border-radius: 10px;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .slide-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .slide-card.loading {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        .slide-number {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #667eea;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+
+        .slide-image-placeholder {
+            width: 100%;
+            height: 120px;
+            background: #f0f0f0;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+        }
+
+        .slide-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        /* Utilities */
+        .hidden {
+            display: none !important;
+        }
+
+        .error-message {
+            background: #fef2f2;
+            color: #991b1b;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .success-message {
+            background: #f0f9ff;
+            color: #0369a1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        /* Enhanced Slide Editor Styles */
+        .slide-card.dragging {
+            opacity: 0.5;
+            transform: scale(1.05);
+        }
+        .slide-actions {
+            display: flex;
+            gap: 5px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .slide-action-btn {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            flex: 1;
+            min-width: 60px;
+        }
+        .edit-btn { background: #667eea; color: white; }
+        .duplicate-btn { background: #28a745; color: white; }
+        .delete-btn { background: #e53e3e; color: white; }
+        .enhance-btn { background: #fbbf24; color: black; }
+        .slide-action-btn:hover { transform: scale(1.05); }
+        
+        /* Theme Selector */
+        .theme-selector {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        .theme-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .theme-option {
+            padding: 15px;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        .theme-option:hover { border-color: #667eea; }
+        .theme-option.selected {
+            border-color: #667eea;
+            background: #f7f8ff;
+        }
+        
+        /* Edit Modal */
+        .edit-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        .edit-modal.active { display: flex; }
+        .edit-modal-content {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        .edit-field {
+            margin-bottom: 20px;
+        }
+        .edit-field label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .edit-field input,
+        .edit-field textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+        .edit-field textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        /* Add Slide Button */
+        .add-slide-btn {
+            width: 100%;
+            padding: 40px;
+            border: 3px dashed #667eea;
+            border-radius: 10px;
+            background: transparent;
+            color: #667eea;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 20px;
+        }
+        .add-slide-btn:hover { background: #f7f8ff; }
+        
+        /* Enhance Suggestions */
+        .suggestions-container {
+            background: #f0f9ff;
+            border: 2px solid #3b82f6;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .suggestion-item {
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .suggestion-item:hover { background: #e0f2fe; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Progress Steps -->
+        <div class="progress-steps">
+            <div class="step active" id="step-1">
+                <div class="step-circle">1</div>
+                <div class="step-label">Upload</div>
+            </div>
+            <div class="step" id="step-2">
+                <div class="step-circle">2</div>
+                <div class="step-label">Review</div>
+            </div>
+            <div class="step" id="step-3">
+                <div class="step-circle">3</div>
+                <div class="step-label">Options</div>
+            </div>
+            <div class="step" id="step-4">
+                <div class="step-circle">4</div>
+                <div class="step-label">Process</div>
+            </div>
+            <div class="step" id="step-5">
+                <div class="step-circle">5</div>
+                <div class="step-label">Results</div>
+            </div>
+        </div>
+
+        <!-- Stage Content -->
+        <div class="stage-content">
+            <!-- Stage 1: Upload -->
+            <div class="stage active" id="stage-upload">
+                <h2>Upload or Record Audio</h2>
+                <p style="margin: 20px 0; color: #6c757d;">Upload an audio file or record your voice (max 3 minutes)</p>
+                
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="fileInput" class="hidden" accept="audio/*">
+                    <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+                        📁 Choose Audio File
+                    </button>
+                    <button class="btn btn-danger" id="recordBtn" onclick="toggleRecording()">
+                        🎙️ Start Recording
+                    </button>
+                    <div id="recordingTime" class="hidden" style="margin: 20px 0; font-size: 24px; color: #e53e3e;">00:00</div>
+                    <audio id="audioPreview" controls class="hidden" style="width: 100%; margin-top: 20px;"></audio>
+                </div>
+            </div>
+
+            <!-- Stage 2: Transcript Review -->
+            <div class="stage" id="stage-transcript">
+                <h2>Review Transcript</h2>
+                <p style="margin: 20px 0; color: #6c757d;">Review and edit the transcription if needed</p>
+                
+                <div class="transcript-stats">
+                    <div class="stat">
+                        <div class="stat-value" id="wordCount">0</div>
+                        <div class="stat-label">Words</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="estSlides">0</div>
+                        <div class="stat-label">Est. Slides</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="transcribeTime">0s</div>
+                        <div class="stat-label">Process Time</div>
+                    </div>
+                </div>
+                
+                <div class="transcript-box">
+                    <textarea class="transcript-textarea" id="transcriptText" placeholder="Transcript will appear here..."></textarea>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" onclick="goToStage('upload')">← Back</button>
+                    <button class="btn btn-primary" onclick="regenerateTranscript()">🔄 Regenerate</button>
+                    <button class="btn btn-success" onclick="goToStage('options')">Continue →</button>
+                </div>
+            </div>
+
+            <!-- Stage 3: Generation Options -->
+            <div class="stage" id="stage-options">
+                <h2>Choose Generation Mode</h2>
+                <p style="margin: 20px 0; color: #6c757d;">Select how you want to generate your presentation</p>
+                
+                <div class="option-card" onclick="selectOption('quick')" id="option-quick">
+                    <div class="option-title">⚡ Quick Mode</div>
+                    <div class="option-description">Text-only slides for instant results</div>
+                    <div class="option-time">⏱️ ~30 seconds</div>
+                </div>
+                
+                <div class="option-card" onclick="selectOption('standard')" id="option-standard">
+                    <div class="option-title">🎨 Standard Mode</div>
+                    <div class="option-description">AI-generated images for each slide</div>
+                    <div class="option-time">⏱️ 2-3 minutes</div>
+                </div>
+                
+                <div class="option-card" onclick="selectOption('custom')" id="option-custom">
+                    <div class="option-title">⚙️ Custom Settings</div>
+                    <div class="option-description">Configure your preferences</div>
+                    <div id="customOptions" class="hidden" style="margin-top: 15px;">
+                        <label><input type="checkbox" id="genImages"> Generate images (30s per slide)</label><br>
+                        <label><input type="checkbox" id="speakerNotes" checked> Include speaker notes</label><br>
+                        <label>Number of slides: 
+                            <select id="numSlides">
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7" selected>7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" onclick="goToStage('transcript')">← Back</button>
+                    <button class="btn btn-success" onclick="startGeneration()">Generate Presentation</button>
+                </div>
+            </div>
+
+            <!-- Stage 4: Processing -->
+            <div class="stage" id="stage-processing">
+                <div class="processing-animation">
+                    <div class="spinner"></div>
+                    <h2>Generating Your Presentation</h2>
+                    <div class="stage-indicator" id="currentStage">Initializing...</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                    </div>
+                    <p id="progressText" style="margin: 10px 0; color: #6c757d;">Starting process...</p>
+                    
+                    <!-- Connection status indicator -->
+                    <div id="connectionStatus" style="margin: 10px 0; font-size: 12px; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                        <span style="display: flex; align-items: center;">
+                            <span id="statusDot" style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #28a745; margin-right: 5px;"></span>
+                            <span id="statusText">Connected</span>
+                        </span>
+                        <button class="btn btn-sm" onclick="manualRefreshStatus()" style="padding: 4px 8px; font-size: 12px; background: #f0f0f0; border: 1px solid #ddd;">
+                            🔄 Refresh Status
+                        </button>
+                    </div>
+                    
+                    <!-- Live preview of completed slides -->
+                    <div id="livePreview" class="slides-preview" style="margin-top: 30px; display: none;"></div>
+                    
+                    <button class="btn btn-secondary hidden" onclick="skipImages()" id="skipBtn">Skip Remaining Images</button>
+                </div>
+            </div>
+
+            <!-- Stage 5: Results -->
+            <div class="stage" id="stage-results">
+                <h2>Your Presentation is Ready!</h2>
+                <p style="margin: 20px 0; color: #6c757d;">Edit, reorder, or enhance your slides below</p>
+                
+                <!-- Theme Selector -->
+                <div class="theme-selector">
+                    <h3 style="margin-bottom: 10px;">Choose Theme</h3>
+                    <div class="theme-options">
+                        <div class="theme-option selected" data-theme="default" onclick="changeTheme('default')">Default</div>
+                        <div class="theme-option" data-theme="corporate" onclick="changeTheme('corporate')">Corporate</div>
+                        <div class="theme-option" data-theme="creative" onclick="changeTheme('creative')">Creative</div>
+                        <div class="theme-option" data-theme="minimal" onclick="changeTheme('minimal')">Minimal</div>
+                        <div class="theme-option" data-theme="dark" onclick="changeTheme('dark')">Dark</div>
+                        <div class="theme-option" data-theme="academic" onclick="changeTheme('academic')">Academic</div>
+                    </div>
+                </div>
+                
+                <div class="slides-preview" id="slidesPreview"></div>
+                
+                <button class="add-slide-btn" onclick="addNewSlide()">+ Add New Slide</button>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary" onclick="viewPresentation()">📊 View Presentation</button>
+                    <button class="btn btn-success" onclick="downloadPDF()">📄 Download PDF</button>
+                    <button class="btn btn-secondary" onclick="startOver()">Start New</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Edit Modal -->
+    <div class="edit-modal" id="editModal">
+        <div class="edit-modal-content">
+            <h2>Edit Slide</h2>
+            <div class="edit-field">
+                <label>Title</label>
+                <input type="text" id="editTitle" placeholder="Enter slide title">
+            </div>
+            <div class="edit-field">
+                <label>Content (bullet points)</label>
+                <textarea id="editContent" placeholder="• Point 1&#10;• Point 2&#10;• Point 3"></textarea>
+            </div>
+            <div class="edit-field">
+                <label>Speaker Notes</label>
+                <textarea id="editSpeakerNotes" placeholder="Add speaker notes here"></textarea>
+            </div>
+            <div class="suggestions-container hidden" id="suggestionsContainer">
+                <h3>AI Suggestions</h3>
+                <div id="suggestions"></div>
+            </div>
+            <div class="action-buttons">
+                <button class="btn btn-primary" onclick="saveSlideEdits()">Save Changes</button>
+                <button class="btn enhance-btn" onclick="enhanceSlide()">✨ Enhance with AI</button>
+                <button class="btn btn-secondary" onclick="closeEditModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentStage = 'upload';
+        let audioFile = null;
+        let transcript = '';
+        let selectedOption = 'quick';
+        let jobId = null;
+        let pollInterval = null;
+        let mediaRecorder = null;
+        let audioChunks = [];
+        let recordingStartTime = null;
+        let recordingTimer = null;
+        let pollErrorCount = 0;
+        const MAX_POLL_ERRORS = 3;
+        
+        // Check for existing job on page load
+        window.addEventListener('load', () => {
+            const savedJobId = sessionStorage.getItem('currentJobId');
+            const savedJobStatus = sessionStorage.getItem('currentJobStatus');
+            
+            if (savedJobId && savedJobStatus !== 'completed') {
+                console.log('Found existing job:', savedJobId);
+                jobId = savedJobId;
+                
+                // Check if job is still running
+                fetch(`/api/job-status/${jobId}`)
+                    .then(response => response.json())
+                    .then(status => {
+                        if (status.status === 'processing') {
+                            if (confirm('You have a presentation still being generated. Would you like to continue waiting?')) {
+                                goToStage('processing');
+                                pollForUpdates();
+                            } else {
+                                sessionStorage.removeItem('currentJobId');
+                                sessionStorage.removeItem('currentJobStatus');
+                            }
+                        } else if (status.status === 'completed') {
+                            if (confirm('Your presentation is ready! Would you like to view it?')) {
+                                showResults(status);
+                            } else {
+                                sessionStorage.removeItem('currentJobId');
+                                sessionStorage.removeItem('currentJobStatus');
+                            }
+                        }
+                    })
+                    .catch(err => {
+                        console.error('Error checking saved job:', err);
+                        sessionStorage.removeItem('currentJobId');
+                        sessionStorage.removeItem('currentJobStatus');
+                    });
+            }
+        });
+        
+        // Warn before leaving during processing
+        window.addEventListener('beforeunload', (e) => {
+            if (jobId && pollInterval) {
+                e.preventDefault();
+                e.returnValue = 'Your presentation is still being generated. Are you sure you want to leave?';
+                return e.returnValue;
+            }
+        });
+
+        // File upload handling
+        document.getElementById('fileInput').addEventListener('change', handleFileSelect);
+        
+        const uploadArea = document.getElementById('uploadArea');
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+        
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+        
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0 && files[0].type.startsWith('audio/')) {
+                handleFile(files[0]);
+            }
+        });
+
+        function handleFileSelect(e) {
+            const file = e.target.files[0];
+            if (file) {
+                handleFile(file);
+            }
+        }
+
+        function handleFile(file) {
+            audioFile = file;
+            const audioPreview = document.getElementById('audioPreview');
+            audioPreview.src = URL.createObjectURL(file);
+            audioPreview.classList.remove('hidden');
+            
+            // Auto-proceed to transcription
+            setTimeout(() => transcribeAudio(), 1000);
+        }
+
+        async function toggleRecording() {
+            const recordBtn = document.getElementById('recordBtn');
+            const recordingTime = document.getElementById('recordingTime');
+            
+            if (!mediaRecorder || mediaRecorder.state === 'inactive') {
+                try {
+                    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                    mediaRecorder = new MediaRecorder(stream);
+                    audioChunks = [];
+                    
+                    mediaRecorder.ondataavailable = (e) => {
+                        audioChunks.push(e.data);
+                    };
+                    
+                    mediaRecorder.onstop = () => {
+                        const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+                        audioFile = new File([audioBlob], 'recording.webm', { type: 'audio/webm' });
+                        
+                        const audioUrl = URL.createObjectURL(audioBlob);
+                        const audioPreview = document.getElementById('audioPreview');
+                        audioPreview.src = audioUrl;
+                        audioPreview.classList.remove('hidden');
+                        
+                        // Auto-proceed to transcription
+                        setTimeout(() => transcribeAudio(), 1000);
+                    };
+                    
+                    mediaRecorder.start();
+                    recordBtn.textContent = '⏹️ Stop Recording';
+                    recordBtn.classList.remove('btn-danger');
+                    recordBtn.classList.add('btn-secondary');
+                    recordingTime.classList.remove('hidden');
+                    
+                    recordingStartTime = Date.now();
+                    updateRecordingTime();
+                    
+                    // Auto-stop after 3 minutes
+                    setTimeout(() => {
+                        if (mediaRecorder && mediaRecorder.state === 'recording') {
+                            stopRecording();
+                        }
+                    }, 180000);
+                    
+                } catch (err) {
+                    alert('Error accessing microphone: ' + err.message);
+                }
+            } else {
+                stopRecording();
+            }
+        }
+
+        function stopRecording() {
+            if (mediaRecorder && mediaRecorder.state === 'recording') {
+                mediaRecorder.stop();
+                mediaRecorder.stream.getTracks().forEach(track => track.stop());
+                
+                const recordBtn = document.getElementById('recordBtn');
+                recordBtn.textContent = '🎙️ Start Recording';
+                recordBtn.classList.remove('btn-secondary');
+                recordBtn.classList.add('btn-danger');
+                
+                clearInterval(recordingTimer);
+                document.getElementById('recordingTime').classList.add('hidden');
+            }
+        }
+
+        function updateRecordingTime() {
+            recordingTimer = setInterval(() => {
+                const elapsed = Math.floor((Date.now() - recordingStartTime) / 1000);
+                const minutes = Math.floor(elapsed / 60);
+                const seconds = elapsed % 60;
+                document.getElementById('recordingTime').textContent = 
+                    `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            }, 100);
+        }
+
+        async function transcribeAudio() {
+            if (!audioFile) return;
+            
+            goToStage('transcript');
+            
+            const formData = new FormData();
+            formData.append('audio', audioFile, audioFile.name);
+            
+            try {
+                const startTime = Date.now();
+                const response = await fetch('/api/transcribe', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (!response.ok) throw new Error('Transcription failed');
+                
+                const result = await response.json();
+                const processTime = ((Date.now() - startTime) / 1000).toFixed(1);
+                
+                transcript = result.transcript;
+                document.getElementById('transcriptText').value = transcript;
+                document.getElementById('wordCount').textContent = result.word_count;
+                document.getElementById('estSlides').textContent = result.estimated_slides;
+                document.getElementById('transcribeTime').textContent = processTime + 's';
+                
+            } catch (err) {
+                alert('Error transcribing audio: ' + err.message);
+                goToStage('upload');
+            }
+        }
+
+        async function regenerateTranscript() {
+            if (audioFile) {
+                await transcribeAudio();
+            }
+        }
+
+        function selectOption(option) {
+            selectedOption = option;
+            
+            // Update UI
+            document.querySelectorAll('.option-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            document.getElementById('option-' + option).classList.add('selected');
+            
+            // Show/hide custom options
+            if (option === 'custom') {
+                document.getElementById('customOptions').classList.remove('hidden');
+            } else {
+                document.getElementById('customOptions').classList.add('hidden');
+            }
+        }
+
+        async function startGeneration() {
+            goToStage('processing');
+            
+            // Get options
+            const options = {
+                generate_images: false,
+                speaker_notes: true,
+                num_slides: 7
+            };
+            
+            if (selectedOption === 'standard') {
+                options.generate_images = true;
+            } else if (selectedOption === 'custom') {
+                options.generate_images = document.getElementById('genImages').checked;
+                options.speaker_notes = document.getElementById('speakerNotes').checked;
+                options.num_slides = parseInt(document.getElementById('numSlides').value);
+            }
+            
+            // Get edited transcript
+            transcript = document.getElementById('transcriptText').value;
+            
+            try {
+                // Start generation
+                const response = await fetch('/api/generate-slides', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        transcript: transcript,
+                        options: options
+                    })
+                });
+                
+                if (!response.ok) throw new Error('Generation failed');
+                
+                const result = await response.json();
+                jobId = result.job_id;
+                
+                // Save job ID to session storage
+                sessionStorage.setItem('currentJobId', jobId);
+                sessionStorage.setItem('currentJobStatus', 'processing');
+                console.log('Started job:', jobId);
+                
+                // Start polling for updates
+                pollForUpdates();
+                
+            } catch (err) {
+                alert('Error generating slides: ' + err.message);
+                goToStage('options');
+            }
+        }
+
+        async function manualRefreshStatus() {
+            if (!jobId) {
+                console.log('No job ID to refresh');
+                return;
+            }
+            
+            console.log('Manual refresh requested for job:', jobId);
+            
+            try {
+                const response = await fetch(`/api/job-status/${jobId}`);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const status = await response.json();
+                updateConnectionStatus(true);
+                updateProcessingUI(status);
+                
+                // Check if job completed
+                if (status.status === 'completed') {
+                    clearInterval(pollInterval);
+                    pollInterval = null;
+                    sessionStorage.setItem('currentJobStatus', 'completed');
+                    showResults(status);
+                } else if (status.status === 'failed') {
+                    clearInterval(pollInterval);
+                    pollInterval = null;
+                    sessionStorage.removeItem('currentJobId');
+                    sessionStorage.removeItem('currentJobStatus');
+                    alert('Generation failed: ' + status.error);
+                    goToStage('options');
+                }
+            } catch (err) {
+                console.error('Manual refresh error:', err);
+                updateConnectionStatus(false);
+                alert('Failed to refresh status. Please check your connection.');
+            }
+        }
+        
+        function updateConnectionStatus(isConnected) {
+            const statusDot = document.getElementById('statusDot');
+            const statusText = document.getElementById('statusText');
+            
+            if (statusDot && statusText) {
+                if (isConnected) {
+                    statusDot.style.background = '#28a745';
+                    statusText.textContent = 'Connected';
+                    statusText.style.color = '#28a745';
+                } else {
+                    statusDot.style.background = '#e53e3e';
+                    statusText.textContent = 'Connection Lost';
+                    statusText.style.color = '#e53e3e';
+                }
+            }
+        }
+        
+        function pollForUpdates() {
+            pollErrorCount = 0;  // Reset error count
+            
+            pollInterval = setInterval(async () => {
+                try {
+                    const response = await fetch(`/api/job-status/${jobId}`);
+                    
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    
+                    const status = await response.json();
+                    
+                    // Reset error count on successful poll
+                    pollErrorCount = 0;
+                    
+                    // Update connection status indicator
+                    updateConnectionStatus(true);
+                    
+                    // Update session storage
+                    sessionStorage.setItem('currentJobStatus', status.status);
+                    
+                    updateProcessingUI(status);
+                    
+                    if (status.status === 'completed') {
+                        clearInterval(pollInterval);
+                        pollInterval = null;
+                        sessionStorage.setItem('currentJobStatus', 'completed');
+                        showResults(status);
+                    } else if (status.status === 'failed') {
+                        clearInterval(pollInterval);
+                        pollInterval = null;
+                        sessionStorage.removeItem('currentJobId');
+                        sessionStorage.removeItem('currentJobStatus');
+                        alert('Generation failed: ' + status.error);
+                        goToStage('options');
+                    }
+                } catch (err) {
+                    console.error('Polling error:', err);
+                    pollErrorCount++;
+                    
+                    // Update connection status indicator
+                    updateConnectionStatus(false);
+                    
+                    // Show error message in UI
+                    const progressText = document.getElementById('progressText');
+                    if (progressText) {
+                        progressText.innerHTML = `<span style="color: #e53e3e;">Connection issue... Retrying (${pollErrorCount}/${MAX_POLL_ERRORS})</span>`;
+                    }
+                    
+                    // Stop polling after max errors
+                    if (pollErrorCount >= MAX_POLL_ERRORS) {
+                        clearInterval(pollInterval);
+                        pollInterval = null;
+                        
+                        const retryBtn = document.createElement('button');
+                        retryBtn.className = 'btn btn-primary';
+                        retryBtn.textContent = '🔄 Retry Connection';
+                        retryBtn.onclick = () => {
+                            pollForUpdates();
+                            retryBtn.remove();
+                        };
+                        
+                        const processingDiv = document.querySelector('.processing-animation');
+                        if (processingDiv && !document.getElementById('retryBtn')) {
+                            retryBtn.id = 'retryBtn';
+                            processingDiv.appendChild(retryBtn);
+                        }
+                        
+                        alert('Lost connection to server. Please check your internet connection and click Retry.');
+                    }
+                }
+            }, 2000);
+        }
+
+        function updateProcessingUI(status) {
+            const stageText = {
+                'initializing': 'Initializing...',
+                'generating_content': 'Generating slide content...',
+                'content_ready': 'Slide content ready!',
+                'generating_images': `Generating images in parallel (${status.images_completed || 0}/${status.images_total || 0} completed)...`,
+                'finalizing': 'Finalizing presentation...',
+                'done': 'Complete!'
+            };
+            
+            document.getElementById('currentStage').textContent = stageText[status.stage] || 'Processing...';
+            document.getElementById('progressFill').style.width = status.progress + '%';
+            
+            if (status.stage === 'generating_images' && status.progress > 40) {
+                document.getElementById('skipBtn').classList.remove('hidden');
+            }
+            
+            // Update progress text
+            const timeElapsed = Math.floor((Date.now() - new Date(status.created_at).getTime()) / 1000);
+            const estimatedTime = status.stage === 'generating_images' && status.images_total > 0 ? 
+                Math.round((timeElapsed / (status.images_completed || 1)) * (status.images_total - (status.images_completed || 0))) : 0;
+            
+            let progressMessage = `Processing for ${timeElapsed} seconds...`;
+            if (estimatedTime > 0) {
+                progressMessage += ` (approximately ${estimatedTime} seconds remaining)`;
+            }
+            document.getElementById('progressText').textContent = progressMessage;
+            
+            // Show live preview of completed slides
+            if (status.slides && status.slides.length > 0 && status.stage === 'generating_images') {
+                const livePreview = document.getElementById('livePreview');
+                livePreview.style.display = 'grid';
+                
+                // Update preview with completed images
+                status.slides.forEach((slide, index) => {
+                    let slideCard = document.getElementById(`preview-slide-${index}`);
+                    
+                    if (!slideCard) {
+                        // Create new card if it doesn't exist
+                        slideCard = document.createElement('div');
+                        slideCard.id = `preview-slide-${index}`;
+                        slideCard.className = 'slide-card';
+                        slideCard.innerHTML = `
+                            <div class="slide-number">${index + 1}</div>
+                            <div class="slide-image-placeholder" id="preview-image-${index}">
+                                <div class="spinner" style="width: 30px; height: 30px;"></div>
+                            </div>
+                            <div class="slide-title">${slide.title || 'Slide ' + (index + 1)}</div>
+                        `;
+                        livePreview.appendChild(slideCard);
+                    }
+                    
+                    // Update image if available
+                    const imageContainer = document.getElementById(`preview-image-${index}`);
+                    if (slide.image && !imageContainer.dataset.loaded) {
+                        imageContainer.innerHTML = `<img src="${slide.image}" style="width: 100%; height: 120px; object-fit: cover; border-radius: 5px;">`;
+                        imageContainer.dataset.loaded = 'true';
+                        slideCard.style.animation = 'fadeIn 0.5s ease-in';
+                    }
+                });
+            }
+        }
+
+        let currentSlides = [];
+        let currentEditIndex = -1;
+        let sortable = null;
+        
+        function showResults(status) {
+            // Clear session storage since job is complete
+            sessionStorage.removeItem('currentJobId');
+            sessionStorage.removeItem('currentJobStatus');
+            
+            currentSlides = status.slides;
+            goToStage('results');
+            
+            renderSlides();
+            
+            // Initialize sortable
+            if (sortable) {
+                sortable.destroy();
+            }
+            sortable = new Sortable(document.getElementById('slidesPreview'), {
+                animation: 150,
+                ghostClass: 'dragging',
+                onEnd: function(evt) {
+                    const newOrder = [];
+                    const cards = document.querySelectorAll('.slide-card');
+                    cards.forEach((card) => {
+                        const index = parseInt(card.dataset.index);
+                        newOrder.push(index);
+                    });
+                    reorderSlides(newOrder);
+                }
+            });
+        }
+        
+        function renderSlides() {
+            const preview = document.getElementById('slidesPreview');
+            preview.innerHTML = '';
+            
+            currentSlides.forEach((slide, index) => {
+                const card = document.createElement('div');
+                card.className = 'slide-card';
+                card.dataset.index = index;
+                card.innerHTML = `
+                    <div class="slide-number">${index + 1}</div>
+                    ${slide.image ? 
+                        `<img src="${slide.image}" style="width: 100%; height: 120px; object-fit: cover; border-radius: 5px; margin-bottom: 10px;">` :
+                        `<div class="slide-image-placeholder">No image</div>`
+                    }
+                    <div class="slide-title">${slide.title}</div>
+                    <div class="slide-actions">
+                        <button class="slide-action-btn edit-btn" onclick="editSlide(${index})">Edit</button>
+                        <button class="slide-action-btn duplicate-btn" onclick="duplicateSlide(${index})">Copy</button>
+                        <button class="slide-action-btn delete-btn" onclick="deleteSlide(${index})">Delete</button>
+                        <button class="slide-action-btn enhance-btn" onclick="enhanceSlideContent(${index})">✨</button>
+                    </div>
+                `;
+                preview.appendChild(card);
+            });
+        }
+
+        function editSlide(index) {
+            currentEditIndex = index;
+            const slide = currentSlides[index];
+            
+            document.getElementById('editTitle').value = slide.title;
+            document.getElementById('editContent').value = slide.content;
+            document.getElementById('editSpeakerNotes').value = slide.speaker_notes || '';
+            document.getElementById('editModal').classList.add('active');
+        }
+        
+        function closeEditModal() {
+            document.getElementById('editModal').classList.remove('active');
+            document.getElementById('suggestionsContainer').classList.add('hidden');
+        }
+        
+        async function saveSlideEdits() {
+            if (currentEditIndex < 0) return;
+            
+            const updates = {
+                title: document.getElementById('editTitle').value,
+                content: document.getElementById('editContent').value,
+                speaker_notes: document.getElementById('editSpeakerNotes').value
+            };
+            
+            try {
+                const response = await fetch('/api/update-slide', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        slide_index: currentEditIndex,
+                        updates: updates
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSlides[currentEditIndex] = result.slide;
+                    renderSlides();
+                    closeEditModal();
+                }
+            } catch (err) {
+                alert('Error saving slide: ' + err.message);
+            }
+        }
+        
+        async function duplicateSlide(index) {
+            try {
+                const response = await fetch('/api/duplicate-slide', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        slide_index: index
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSlides = result.slides;
+                    renderSlides();
+                }
+            } catch (err) {
+                alert('Error duplicating slide: ' + err.message);
+            }
+        }
+        
+        async function deleteSlide(index) {
+            if (currentSlides.length <= 1) {
+                alert('Cannot delete the last slide');
+                return;
+            }
+            
+            if (!confirm('Are you sure you want to delete this slide?')) {
+                return;
+            }
+            
+            try {
+                const response = await fetch('/api/delete-slide', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        slide_index: index
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSlides = result.slides;
+                    renderSlides();
+                }
+            } catch (err) {
+                alert('Error deleting slide: ' + err.message);
+            }
+        }
+        
+        async function addNewSlide() {
+            try {
+                const response = await fetch('/api/add-slide', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        position: -1
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSlides = result.slides;
+                    renderSlides();
+                    // Auto-edit the new slide
+                    editSlide(currentSlides.length - 1);
+                }
+            } catch (err) {
+                alert('Error adding slide: ' + err.message);
+            }
+        }
+        
+        async function reorderSlides(newOrder) {
+            try {
+                const response = await fetch('/api/reorder-slides', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        order: newOrder
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSlides = result.slides;
+                    renderSlides();
+                }
+            } catch (err) {
+                alert('Error reordering slides: ' + err.message);
+            }
+        }
+        
+        let currentSuggestions = null;
+        
+        async function enhanceSlide() {
+            if (currentEditIndex < 0) return;
+            
+            try {
+                const response = await fetch('/api/enhance-content', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        slide_index: currentEditIndex
+                    })
+                });
+                
+                if (response.ok) {
+                    const result = await response.json();
+                    currentSuggestions = result.suggestions;
+                    
+                    document.getElementById('suggestionsContainer').classList.remove('hidden');
+                    const suggestionsDiv = document.getElementById('suggestions');
+                    suggestionsDiv.innerHTML = `
+                        <div class="suggestion-item" onclick="applySuggestionFromCurrent()">
+                            <strong>Enhanced Version:</strong><br>
+                            <strong>Title:</strong> ${currentSuggestions.title}<br>
+                            <strong>Content:</strong><br>${currentSuggestions.content.replace(/\n/g, '<br>')}<br>
+                            <strong>Notes:</strong> ${currentSuggestions.speaker_notes}
+                        </div>
+                    `;
+                }
+            } catch (err) {
+                alert('Error enhancing slide: ' + err.message);
+            }
+        }
+        
+        function applySuggestionFromCurrent() {
+            if (currentSuggestions) {
+                applySuggestion(currentSuggestions.title, currentSuggestions.content, currentSuggestions.speaker_notes);
+            }
+        }
+        
+        async function enhanceSlideContent(index) {
+            currentEditIndex = index;
+            await enhanceSlide();
+            editSlide(index);
+        }
+        
+        function applySuggestion(title, content, notes) {
+            document.getElementById('editTitle').value = title;
+            document.getElementById('editContent').value = content;
+            document.getElementById('editSpeakerNotes').value = notes;
+            document.getElementById('suggestionsContainer').classList.add('hidden');
+        }
+        
+        async function changeTheme(theme) {
+            // Update UI
+            document.querySelectorAll('.theme-option').forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            document.querySelector(`[data-theme="${theme}"]`).classList.add('selected');
+            
+            // Update server
+            try {
+                const response = await fetch('/api/change-theme', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        job_id: jobId,
+                        theme: theme
+                    })
+                });
+                
+                if (response.ok) {
+                    console.log('Theme changed to:', theme);
+                }
+            } catch (err) {
+                console.error('Error changing theme:', err);
+            }
+        }
+
+        async function skipImages() {
+            if (!jobId) return;
+            
+            if (confirm('Skip remaining image generation and view results?')) {
+                // Stop polling
+                if (pollInterval) {
+                    clearInterval(pollInterval);
+                    pollInterval = null;
+                }
+                
+                // Get current job status and show results
+                try {
+                    const response = await fetch(`/api/job-status/${jobId}`);
+                    if (response.ok) {
+                        const status = await response.json();
+                        // Mark as completed even if images aren't all done
+                        status.status = 'completed';
+                        showResults(status);
+                    }
+                } catch (err) {
+                    console.error('Error getting job status:', err);
+                    alert('Error loading results. Please try refreshing the page.');
+                }
+            }
+        }
+
+        function viewPresentation() {
+            if (jobId) {
+                window.open(`/presentation/${jobId}`, '_blank');
+            }
+        }
+
+        function downloadPDF() {
+            if (jobId) {
+                window.open(`/pdf/${jobId}`, '_blank');
+            }
+        }
+
+        function startOver() {
+            // Clear state variables
+            audioFile = null;
+            transcript = '';
+            jobId = null;
+            pollErrorCount = 0;
+            selectedOption = 'quick';
+            
+            // Clear intervals
+            if (pollInterval) {
+                clearInterval(pollInterval);
+                pollInterval = null;
+            }
+            if (recordingTimer) {
+                clearInterval(recordingTimer);
+                recordingTimer = null;
+            }
+            
+            // Clear session storage
+            sessionStorage.removeItem('currentJobId');
+            sessionStorage.removeItem('currentJobStatus');
+            
+            // Reset UI elements
+            const fileInput = document.getElementById('fileInput');
+            if (fileInput) {
+                fileInput.value = ''; // Clear the file input
+            }
+            
+            const audioPreview = document.getElementById('audioPreview');
+            if (audioPreview) {
+                audioPreview.src = '';
+                audioPreview.classList.add('hidden');
+            }
+            
+            const transcriptText = document.getElementById('transcriptText');
+            if (transcriptText) {
+                transcriptText.value = '';
+            }
+            
+            // Clear live preview area
+            const livePreview = document.getElementById('livePreview');
+            if (livePreview) {
+                livePreview.innerHTML = '';
+                livePreview.style.display = 'none';
+            }
+            
+            // Clear slides preview
+            const slidesPreview = document.getElementById('slidesPreview');
+            if (slidesPreview) {
+                slidesPreview.innerHTML = '';
+            }
+            
+            // Reset recording button if needed
+            const recordBtn = document.getElementById('recordBtn');
+            if (recordBtn && recordBtn.classList.contains('recording')) {
+                recordBtn.textContent = '🎙️ Start Recording';
+                recordBtn.classList.remove('recording');
+                recordBtn.classList.remove('btn-secondary');
+                recordBtn.classList.add('btn-danger');
+            }
+            
+            // Reset recording time display
+            const recordingTime = document.getElementById('recordingTime');
+            if (recordingTime) {
+                recordingTime.textContent = '00:00';
+                recordingTime.classList.add('hidden');
+            }
+            
+            // Reset custom options
+            const customOptions = document.getElementById('customOptions');
+            if (customOptions) {
+                customOptions.classList.add('hidden');
+            }
+            
+            // Reset option cards selection
+            document.querySelectorAll('.option-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            
+            // Stop any active media recorder
+            if (mediaRecorder && mediaRecorder.state === 'recording') {
+                mediaRecorder.stop();
+                mediaRecorder.stream.getTracks().forEach(track => track.stop());
+                mediaRecorder = null;
+            }
+            
+            // Go to upload stage
+            goToStage('upload');
+        }
+
+        function goToStage(stageName) {
+            currentStage = stageName;
+            
+            // Update progress steps
+            const steps = ['upload', 'transcript', 'options', 'processing', 'results'];
+            const currentIndex = steps.indexOf(stageName);
+            
+            document.querySelectorAll('.step').forEach((step, index) => {
+                step.classList.remove('active', 'completed');
+                if (index < currentIndex) {
+                    step.classList.add('completed');
+                } else if (index === currentIndex) {
+                    step.classList.add('active');
+                }
+            });
+            
+            // Update stage content
+            document.querySelectorAll('.stage').forEach(stage => {
+                stage.classList.remove('active');
+            });
+            document.getElementById('stage-' + stageName).classList.add('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,7860 @@
+[
+  {
+    "ts": "1752769891.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 CI/CD pipeline. Today: working on caching layer. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752770611.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Morning all! \u2615 Wrapped up error handling yesterday. Moving on to mobile responsiveness today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752770791.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on API integration. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752771271.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed user dashboard. Today focusing on API integration. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752771271.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Standup: Finished security audit, starting caching layer today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U008",
+          "U003"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U004",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752771391.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Yesterday - security audit, Today - user dashboard, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U007",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752773671.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Updated the integration API documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752776311.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Finally solved that deployment failure! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752780031.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Great work on search feature @David Lee! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752790771.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Alex Kumar your solution for real-time updates is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U001",
+          "U005",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752793111.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "FYI: search feature deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U006",
+          "U005"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752798991.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Alex Kumar your solution for integration API is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752799231.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Thanks for the help with security vulnerability @Tom Wilson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752803131.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Emma Watson can you review search feature when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752803671.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Great work on reporting module @David Lee! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U004",
+          "U002",
+          "U001"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U007",
+          "U001",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752856291.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished performance testing, starting payment processing today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752856411.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning all! \u2615 Wrapped up payment processing yesterday. Moving on to caching layer today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752856651.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Morning. Yesterday: payment processing. Today: database optimization. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752856891.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on user dashboard. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752857431.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 notification system. Today: working on security audit. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752857911.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Standup: Finished CI/CD pipeline, starting search functionality today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U004"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U003",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752861451.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Finally solved that API timeout! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U006"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U003",
+          "U001",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752862651.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752867751.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U004",
+          "U006"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U005",
+          "U001",
+          "U003"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U002",
+          "U004",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752870631.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752872011.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Finally solved that race condition! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752882811.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with performance bottleneck @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U007",
+          "U001",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752882991.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Rachel Green \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752887491.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Finally solved that UI rendering issue! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752944851.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752947431.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Thanks for the help with memory leak @Alex Kumar! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752949111.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Finally solved that database deadlock! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752950431.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Thanks for the help with data inconsistency @Alex Kumar! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752950971.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Lisa Park your solution for integration API is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752958771.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752969091.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Emma Watson can you review reporting module when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752969331.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1752973051.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on mobile app @Tom Wilson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1752975991.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "FYI: reporting module deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753032331.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Thanks for the help with test failures @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753033291.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Alex Kumar your solution for admin panel is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753037071.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Emma Watson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753037611.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Lisa Park the search feature is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753042291.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Finally solved that performance bottleneck! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753042351.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Tom Wilson the notification center is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753051591.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@David Lee can you review integration API when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753055071.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@Alex Kumar your solution for analytics dashboard is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753057591.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "FYI @Tom Wilson, I've updated advanced filters based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753061131.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753116031.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 error handling. Today: working on database optimization. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U001",
+          "U003",
+          "U002"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753116271.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Hey team! Yesterday: \u2705 logging system. Today: working on data migration. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753116271.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - caching layer, Today - data migration, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753116331.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed performance testing. Today focusing on security audit. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753116571.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Standup: Finished caching layer, starting search functionality today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753116691.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Hey team! Yesterday: \u2705 database optimization. Today: working on API integration. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753118191.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Rachel Green your solution for bulk operations is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U007",
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753118611.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI: export functionality deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753121971.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI: analytics dashboard deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753122451.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753124071.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Just deployed admin panel to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U002",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753124431.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753130371.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Updated the advanced filters documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753131151.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on reporting module @Mike Rodriguez! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753133191.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Great work on reporting module @Lisa Park! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753135171.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI @Emma Watson, I've updated bulk operations based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753136911.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Updated the advanced filters documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U005",
+          "U008",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753140691.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI @Emma Watson, I've updated bulk operations based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U003",
+          "U008"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U002",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753147531.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with UI rendering issue @Tom Wilson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753148131.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on analytics dashboard @Emma Watson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U001",
+          "U008",
+          "U007"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753202011.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning all! \u2615 Wrapped up caching layer yesterday. Moving on to user dashboard today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753202551.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed mobile responsiveness. Today focusing on database optimization. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U005",
+          "U006"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U002",
+          "U007",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753202551.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: API integration taking longer than expected. Will try to start search functionality if time permits",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753203211.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Hey team! Yesterday: \u2705 CI/CD pipeline. Today: working on caching layer. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753203331.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning. Yesterday: data migration. Today: logging system. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753203451.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 CI/CD pipeline. Today: working on logging system. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753204171.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U001",
+          "U008"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U001",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753208191.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Great work on bulk operations @Mike Rodriguez! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U001",
+          "U002"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U007",
+          "U002",
+          "U001"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753208851.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Great work on integration API @Lisa Park! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U004",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753225111.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with memory leak @Tom Wilson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753232311.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Just deployed reporting module to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U001",
+          "U006"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U003",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753233091.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Thanks for the help with performance bottleneck @Tom Wilson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U008",
+          "U005"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U008",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753233631.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed export functionality to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U002",
+          "U007",
+          "U004"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U001",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753288591.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Standup: Finished notification system, starting error handling today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753288831.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Morning. Yesterday: API integration. Today: mobile responsiveness. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U006",
+          "U007",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753289371.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Hey team! Yesterday: \u2705 API integration. Today: working on logging system. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753289491.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed authentication module. Today focusing on user dashboard. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U001",
+          "U005",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753289491.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on notification system. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U001",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753289491.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Morning. Yesterday: performance testing. Today: mobile responsiveness. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 2,
+        "users": [
+          "U004",
+          "U006",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753295191.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Tom Wilson can you review real-time updates when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753310191.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Mike Rodriguez the notification center is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753310611.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753313311.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Rachel Green this memory leak is more complex than we thought... \ud83d\ude30",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753313671.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Just deployed mobile app to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753314211.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Just deployed export functionality to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U006"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U005",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753320151.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Alex Kumar the admin panel is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753374691.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed API integration. Today focusing on caching layer. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U006",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753375171.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Standup: Finished search functionality, starting authentication module today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U004",
+          "U008"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753375291.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Yesterday - user dashboard, Today - user dashboard, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753375831.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Hey team! Yesterday: \u2705 CI/CD pipeline. Today: working on mobile responsiveness. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U003",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753376191.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Yesterday - caching layer, Today - error handling, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753376311.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed API integration. Today focusing on CI/CD pipeline. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753378471.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Great work on integration API @Rachel Green! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753378831.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753379731.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed bulk operations to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U006",
+          "U002",
+          "U001"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U008",
+          "U003",
+          "U007"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U002",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753381471.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@David Lee the notification center is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753385731.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI: export functionality deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753386451.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed notification center to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753393231.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Great work on advanced filters @David Lee! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U003",
+          "U008"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U006",
+          "U007"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U003",
+          "U005",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753394911.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Thanks for the help with UI rendering issue @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753395811.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U005",
+          "U007",
+          "U003"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U007",
+          "U006"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 3,
+        "users": [
+          "U007",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753403611.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Updated the bulk operations documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753408231.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753408531.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Emma Watson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753461931.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 authentication module. Today: working on search functionality. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753462051.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Standup: Finished caching layer, starting payment processing today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753462111.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: mobile responsiveness taking longer than expected. Will try to start data migration if time permits",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753462411.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Morning all! \u2615 Wrapped up performance testing yesterday. Moving on to search functionality today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753462471.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed error handling. Today focusing on error handling. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753462831.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning. Yesterday: CI/CD pipeline. Today: error handling. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 1,
+        "users": [
+          "U004",
+          "U003",
+          "U006"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U002",
+          "U001",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753463311.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Another late night fixing security vulnerability... \ud83d\ude34",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753468471.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Great work on reporting module @Tom Wilson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U006",
+          "U007"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U005",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753471531.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Tom Wilson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753477111.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Finally solved that merge conflicts! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753478131.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Alex Kumar your solution for advanced filters is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753550251.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753552171.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "FYI @Alex Kumar, I've updated advanced filters based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753557871.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753560211.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Finally solved that security vulnerability! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753562911.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed admin panel to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753563331.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Rachel Green can you review real-time updates when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753565911.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Great work on admin panel @Sarah Chen! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753567651.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Mike Rodriguez your solution for export functionality is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753569991.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Sarah Chen need urgent help with deployment failure. Been stuck for hours \ud83d\ude1e",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753578091.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753637011.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Finally solved that race condition! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753640311.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 3,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U001",
+          "U007",
+          "U003"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U004",
+          "U008",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753646191.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Updated the user profile documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U004"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U006",
+          "U004",
+          "U005"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U004",
+          "U002",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753648831.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Emma Watson can you review analytics dashboard when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U005",
+          "U003",
+          "U001"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U005",
+          "U006",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753650271.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753651951.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Mike Rodriguez your solution for export functionality is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753659931.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Just deployed analytics dashboard to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U003",
+          "U007"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U001",
+          "U004"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U002",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753662871.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Finally solved that race condition! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U007",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753663831.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U008",
+          "U006",
+          "U003"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753664431.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Rachel Green \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753664551.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI @David Lee, I've updated export functionality based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 3,
+        "users": [
+          "U002",
+          "U006"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U008",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753720471.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning all! \u2615 Wrapped up payment processing yesterday. Moving on to search functionality today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753720531.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Standup: Finished authentication module, starting payment processing today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753720771.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Hey team! Yesterday: \u2705 authentication module. Today: working on data migration. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753720831.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished security audit, starting API integration today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753721191.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Standup: Finished performance testing, starting security audit today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753721971.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - caching layer, Today - notification system, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753732411.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753734451.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Great work on real-time updates @Alex Kumar! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753736791.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Rachel Green can you review user profile when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U003",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753740991.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI @Emma Watson, I've updated export functionality based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753745131.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed export functionality to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753752211.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Thanks for the help with performance bottleneck @Sarah Chen! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U004",
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U007",
+          "U006",
+          "U001"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U007",
+          "U003",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753752751.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Sarah Chen \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U008",
+          "U004",
+          "U007"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U007",
+          "U004"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U001",
+          "U002",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753806631.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Hey team! Yesterday: \u2705 caching layer. Today: working on error handling. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U004",
+          "U006",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753806871.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Hey team! Yesterday: \u2705 database optimization. Today: working on error handling. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753807411.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning. Yesterday: API integration. Today: logging system. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U005",
+          "U003",
+          "U008"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U004",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753807591.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed database optimization. Today focusing on user dashboard. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U008",
+          "U002"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U004",
+          "U006",
+          "U005"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753807831.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning all! \u2615 Wrapped up security audit yesterday. Moving on to security audit today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753808131.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Yesterday: struggled with error handling. Today: trying to finish database optimization. Running behind schedule",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753809211.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Alex Kumar your solution for advanced filters is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753810651.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI @Emma Watson, I've updated analytics dashboard based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753819891.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI: analytics dashboard deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U007",
+          "U004",
+          "U008"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 3,
+        "users": [
+          "U004"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753823251.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Alex Kumar the integration API is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753824271.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Finally solved that memory leak! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753825411.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@Alex Kumar can you review admin panel when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753829371.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Thanks for the help with race condition @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753837411.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "FYI @Tom Wilson, I've updated advanced filters based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753839751.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "This memory leak is driving me crazy. Third attempt today",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U002",
+          "U004",
+          "U003"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U007",
+          "U001",
+          "U005"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753840111.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Great work on search feature @Rachel Green! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753893031.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Morning. Yesterday: authentication module. Today: notification system. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U006",
+          "U007",
+          "U002"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U008",
+          "U004",
+          "U007"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753893211.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning. Yesterday: notification system. Today: error handling. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753893571.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed caching layer. Today focusing on payment processing. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753893631.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning all! \u2615 Wrapped up error handling yesterday. Moving on to caching layer today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U002",
+          "U008",
+          "U006"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753894051.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Hey team! Yesterday: \u2705 error handling. Today: working on database optimization. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753894111.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished logging system, starting user dashboard today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753897951.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "FYI @Emma Watson, I've updated search feature based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753899571.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Sarah Chen your solution for mobile app is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U003",
+          "U002"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753900291.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Mike Rodriguez \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753908151.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753908571.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Lisa Park your solution for user profile is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753908991.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753910131.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Emma Watson can you review admin panel when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753912531.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753913431.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753913911.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 3,
+        "users": [
+          "U003",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753914091.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with API timeout @Rachel Green! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753979611.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Yesterday - mobile responsiveness, Today - CI/CD pipeline, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U005",
+          "U008"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753979671.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - database optimization, Today - database optimization, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753980391.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning. Yesterday: search functionality. Today: security audit. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753980571.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Hey team! Yesterday: \u2705 notification system. Today: working on authentication module. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U001",
+          "U006",
+          "U004"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U007",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753980991.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on error handling. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U001",
+          "U002",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753981231.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Morning. Yesterday: notification system. Today: performance testing. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753990891.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Just deployed real-time updates to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U008",
+          "U002"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U008",
+          "U005",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753992571.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Tom Wilson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753993351.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@Mike Rodriguez can you review bulk operations when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U005",
+          "U003"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U004",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753996171.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U007",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753996591.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U007",
+          "U003",
+          "U008"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U008",
+          "U003",
+          "U004"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U008",
+          "U007",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753997851.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI: integration API deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1753998391.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Mike Rodriguez your solution for bulk operations is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U005",
+          "U007",
+          "U004"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U006",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1753999231.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @David Lee \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754001031.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Thanks for the help with database deadlock @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754002351.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754006971.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "FYI @Lisa Park, I've updated search feature based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754012671.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Thanks for the help with data inconsistency @Tom Wilson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754013211.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on user profile @Emma Watson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U007",
+          "U003",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754065891.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Morning. Yesterday: CI/CD pipeline. Today: caching layer. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U007",
+          "U004",
+          "U002"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U001",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754066191.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning all! \u2615 Wrapped up API integration yesterday. Moving on to mobile responsiveness today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U003",
+          "U007",
+          "U008"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U004",
+          "U008"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754066491.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Yesterday - performance testing, Today - mobile responsiveness, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754066851.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Standup: Finished mobile responsiveness, starting CI/CD pipeline today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 4,
+        "users": [
+          "U001",
+          "U004",
+          "U007"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 3,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754066851.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Yesterday - mobile responsiveness, Today - API integration, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754067631.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning all! \u2615 Wrapped up data migration yesterday. Moving on to notification system today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754069251.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Just deployed admin panel to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U003",
+          "U007",
+          "U008"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754078191.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Just deployed notification center to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754078491.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Just deployed search feature to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U002",
+          "U005"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754078551.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI: export functionality deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754097751.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "I think we seriously underestimated search feature",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754154391.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with deployment failure @Rachel Green! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U008",
+          "U003"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U007",
+          "U005",
+          "U006"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 4,
+        "users": [
+          "U007",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754154811.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Updated the search feature documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754156131.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754156431.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Thanks for the help with performance bottleneck @Emma Watson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U004",
+          "U001"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754157391.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "FYI @Rachel Green, I've updated notification center based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754159551.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754175931.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754179051.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U008",
+          "U004",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754181151.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754182231.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI @Sarah Chen, I've updated mobile app based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754184691.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI @Mike Rodriguez, I've updated notification center based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U008",
+          "U003",
+          "U005"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U007",
+          "U005",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754185171.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI @Emma Watson, I've updated advanced filters based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U002",
+          "U006",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754185351.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Tom Wilson your solution for analytics dashboard is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754185951.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U007",
+          "U006",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754186371.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U006",
+          "U005",
+          "U003"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U005",
+          "U004"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U006",
+          "U005",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754241331.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754242351.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754249611.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI: mobile app deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U001",
+          "U002",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754254531.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "FYI: admin panel deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754258491.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Finally solved that API timeout! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754261551.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Sarah Chen the integration API is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754325871.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Hey team! Yesterday: \u2705 error handling. Today: working on caching layer. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754326051.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Hey team! Yesterday: \u2705 authentication module. Today: working on security audit. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U008",
+          "U005",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754326231.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning. Yesterday: notification system. Today: logging system. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754326291.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed error handling. Today focusing on payment processing. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754326531.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 payment processing. Today: working on CI/CD pipeline. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754326531.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished payment processing, starting database optimization today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754328511.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on user profile @Rachel Green! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754334991.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Finally solved that database deadlock! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754339071.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 2,
+        "users": [
+          "U008",
+          "U001",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754340811.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Thanks for the help with test failures @Emma Watson! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754343211.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Lisa Park the notification center is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 1,
+        "users": [
+          "U001",
+          "U006",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754345611.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Rachel Green can you review user profile when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U005",
+          "U007",
+          "U002"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754347471.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Mike Rodriguez can you review advanced filters when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754356351.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Rachel Green \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754411551.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - search functionality, Today - notification system, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754411611.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished search functionality, starting search functionality today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754411671.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Yesterday - search functionality, Today - payment processing, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754412151.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning. Yesterday: logging system. Today: payment processing. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U003",
+          "U007",
+          "U005"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 1,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754412391.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on performance testing. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754412751.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 user dashboard. Today: working on user dashboard. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754413351.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U006"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U008",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754421331.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Tom Wilson your solution for admin panel is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U005",
+          "U006"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754427271.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Thanks for the help with authentication bug @Mike Rodriguez! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754427451.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on user profile @Emma Watson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U003",
+          "U004"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U007",
+          "U004",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754429071.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Alex Kumar your solution for integration API is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754434291.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Finally solved that database deadlock! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754436751.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Emma Watson your solution for notification center is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754439331.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Alex Kumar the reporting module is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754442031.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Alex Kumar can you review real-time updates when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754497831.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning. Yesterday: logging system. Today: logging system. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U005",
+          "U004",
+          "U007"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754497891.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning all! \u2615 Wrapped up database optimization yesterday. Moving on to database optimization today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754497891.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Standup: Finished search functionality, starting authentication module today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U006",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754498371.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Standup: Finished user dashboard, starting database optimization today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754498491.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on database optimization. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754499151.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Standup: Finished user dashboard, starting authentication module today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754501491.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Finally solved that authentication bug! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754505391.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "FYI @Rachel Green, I've updated mobile app based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754509831.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Emma Watson can you review real-time updates when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754513191.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754527831.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Rachel Green the notification center is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 3,
+        "users": [
+          "U005",
+          "U008",
+          "U007"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U007",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754584231.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed user dashboard. Today focusing on database optimization. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754585131.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed caching layer. Today focusing on logging system. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754585311.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Hey team! Yesterday: \u2705 notification system. Today: working on database optimization. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754585431.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning all! \u2615 Wrapped up security audit yesterday. Moving on to user dashboard today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754585791.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed mobile responsiveness. Today focusing on user dashboard. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754585851.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Morning. Yesterday: error handling. Today: data migration. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754587711.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Great work on real-time updates @Tom Wilson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754588011.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Just deployed integration API to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U006",
+          "U004",
+          "U005"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754588671.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Tom Wilson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754588731.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754589211.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Lisa Park your solution for integration API is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U001",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754598451.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI @Emma Watson, I've updated mobile app based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754600551.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754603611.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Tom Wilson the bulk operations is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U003",
+          "U002",
+          "U008"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754604991.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754605471.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI: analytics dashboard deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U004",
+          "U002",
+          "U003"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U004",
+          "U002",
+          "U001"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U001",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754606671.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Finally solved that UI rendering issue! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 3,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754609311.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "FYI: user profile deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754610091.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "FYI: bulk operations deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 1,
+        "users": [
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754611411.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Emma Watson your solution for reporting module is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U003",
+          "U005",
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754613031.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754671231.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished performance testing, starting notification system today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754671291.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 security audit. Today: working on database optimization. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U004",
+          "U008",
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754671351.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Hey team! Yesterday: \u2705 logging system. Today: working on database optimization. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754671351.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Standup: Finished error handling, starting error handling today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U006",
+          "U004",
+          "U005"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U006",
+          "U005",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754672071.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed user dashboard. Today focusing on authentication module. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U003",
+          "U008",
+          "U002"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U002",
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754672251.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Morning. Yesterday: logging system. Today: search functionality. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U001",
+          "U003",
+          "U006"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 2,
+        "users": [
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754674351.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@David Lee your solution for analytics dashboard is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 1,
+        "users": [
+          "U003",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754692471.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Another late night fixing UI rendering issue... \ud83d\ude34",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754697151.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Mike Rodriguez your solution for admin panel is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754700991.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Rachel Green your solution for bulk operations is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754701291.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Updated the user profile documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U005",
+          "U007",
+          "U004"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 1,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754702851.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Updated the user profile documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754761771.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI @Sarah Chen, I've updated user profile based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754761831.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Thanks for the help with data inconsistency @Sarah Chen! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754766451.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Tom Wilson your solution for real-time updates is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U006",
+          "U008"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U008",
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 1,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754766751.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Emma Watson your solution for search feature is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754772811.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754790031.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Sarah Chen can you review export functionality when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 1,
+        "users": [
+          "U002"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U008",
+          "U007"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754847811.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Weekend work again to meet the deadline \ud83d\ude14",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754850151.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Rachel Green your solution for export functionality is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754855191.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "FYI @Sarah Chen, I've updated integration API based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754858911.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Emma Watson this API timeout is more complex than we thought... \ud83d\ude30",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754858971.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Could use a break after this sprint",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754861911.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "@Tom Wilson your solution for user profile is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 2,
+        "users": [
+          "U007",
+          "U006",
+          "U005"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U006",
+          "U004"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 1,
+        "users": [
+          "U005",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754862391.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 4,
+        "users": [
+          "U005",
+          "U004",
+          "U003"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U005",
+          "U008",
+          "U007"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 3,
+        "users": [
+          "U005",
+          "U002",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754863111.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI @Emma Watson, I've updated admin panel based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754869711.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Just deployed analytics dashboard to production! \ud83d\ude80 Everything looking good!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754929951.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Morning. Yesterday: performance testing. Today: user dashboard. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754930251.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Hey team! Yesterday: \u2705 performance testing. Today: working on data migration. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 3,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754930611.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning all! \u2615 Wrapped up data migration yesterday. Moving on to error handling today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754930611.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Morning. Yesterday: performance testing. Today: authentication module. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754930971.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Yesterday - logging system, Today - database optimization, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754931511.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Morning. Yesterday: search functionality. Today: security audit. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754933671.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Tom Wilson \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754936611.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Rachel Green the analytics dashboard is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754940691.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on export functionality @Lisa Park! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 3,
+        "users": [
+          "U006"
+        ]
+      },
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U006"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754941831.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754944231.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U008",
+          "U001"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754945371.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 4,
+        "users": [
+          "U002",
+          "U007",
+          "U006"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 1,
+        "users": [
+          "U004"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1754953411.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Updated the notification center documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754957371.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Tom Wilson the real-time updates is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754960911.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Updated the notification center documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1754963311.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755016531.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Hey team! Yesterday: \u2705 security audit. Today: working on mobile responsiveness. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755016651.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Yesterday - database optimization, Today - authentication module, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 2,
+        "users": [
+          "U003"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 4,
+        "users": [
+          "U006"
+        ]
+      },
+      {
+        "name": "ok_hand",
+        "count": 4,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755016651.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Morning. Yesterday: payment processing. Today: error handling. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755016891.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Standup: Finished security audit, starting mobile responsiveness today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755017011.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning. Yesterday: authentication module. Today: data migration. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755017071.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - authentication module, Today - CI/CD pipeline, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755020131.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "FYI: advanced filters deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755022951.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Alex Kumar the advanced filters is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755025171.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Sarah Chen can you review bulk operations when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U001"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U004",
+          "U002"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 2,
+        "users": [
+          "U003",
+          "U005",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755034111.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Great work on export functionality @Emma Watson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755035911.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Meeting notes from today's sync are in the wiki",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755039751.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Lisa Park can you review mobile app when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755041311.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI @David Lee, I've updated mobile app based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755043771.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI @Rachel Green, I've updated admin panel based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755047911.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Great work on reporting module @Alex Kumar! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 2,
+        "users": [
+          "U008",
+          "U003",
+          "U006"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U004",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755102811.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning all! \u2615 Wrapped up payment processing yesterday. Moving on to payment processing today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "thumbsup",
+        "count": 4,
+        "users": [
+          "U007",
+          "U002"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755102931.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Standup: Finished security audit, starting notification system today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755102991.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Hey team! Yesterday: \u2705 CI/CD pipeline. Today: working on user dashboard. Everything on track \ud83d\udc4d",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755103411.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Morning. Yesterday: payment processing. Today: mobile responsiveness. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 2,
+        "users": [
+          "U002",
+          "U003"
+        ]
+      },
+      {
+        "name": "white_check_mark",
+        "count": 3,
+        "users": [
+          "U004",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755104251.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Morning all! \u2615 Wrapped up data migration yesterday. Moving on to data migration today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755104251.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Yesterday - API integration, Today - database optimization, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "ok_hand",
+        "count": 2,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 3,
+        "users": [
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755106651.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Rachel Green this test failures is more complex than we thought... \ud83d\ude30",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755110431.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Sarah Chen the admin panel is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755114751.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Client loved the demo! Great job everyone! \ud83c\udf8a",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 1,
+        "users": [
+          "U004",
+          "U007",
+          "U003"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U007",
+          "U006"
+        ]
+      },
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U001",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755116491.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "FYI @Sarah Chen, I've updated reporting module based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755119791.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "@Emma Watson your solution for user profile is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 2,
+        "users": [
+          "U002",
+          "U006"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U005",
+          "U007",
+          "U002"
+        ]
+      },
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U003",
+          "U002"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755127051.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Thanks for the help with database deadlock @David Lee! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U006",
+          "U002",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755128371.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Emma Watson the export functionality is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755189631.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "Standup: Finished notification system, starting performance testing today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755189991.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Morning. Yesterday: API integration. Today: performance testing. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "white_check_mark",
+        "count": 4,
+        "users": [
+          "U001",
+          "U006"
+        ]
+      },
+      {
+        "name": "eyes",
+        "count": 4,
+        "users": [
+          "U004",
+          "U003",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755189991.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Yesterday - logging system, Today - performance testing, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "eyes",
+        "count": 4,
+        "users": [
+          "U002",
+          "U001"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755190051.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Morning. Yesterday: caching layer. Today: security audit. No blockers.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755190411.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed notification system. Today focusing on caching layer. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755190711.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished database optimization, starting payment processing today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755191011.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Updated the analytics dashboard documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755193171.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Reminder: code freeze starts Friday",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 4,
+        "users": [
+          "U008",
+          "U005"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755199231.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Emma Watson can you review advanced filters when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755199651.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI: reporting module deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755200131.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI: notification center deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755204031.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Updated the search feature documentation",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755214711.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Thanks for the help with deployment failure @Sarah Chen! Really appreciate it \ud83d\ude4f",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755215371.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "FYI: bulk operations deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755218311.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "@Mike Rodriguez the integration API is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "heart",
+        "count": 3,
+        "users": [
+          "U006",
+          "U005"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 2,
+        "users": [
+          "U004",
+          "U007",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755219571.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Alex Kumar \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755221431.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Team lunch was awesome! Thanks for organizing @Sarah Chen \ud83c\udf55",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755275671.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Standup: Finished database optimization, starting notification system today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755276151.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Good morning team! \ud83c\udf1f Yesterday I completed error handling. Today focusing on search functionality. Feeling great about our progress!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755276391.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "Morning all! \u2615 Wrapped up payment processing yesterday. Moving on to caching layer today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755276451.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "Yesterday - logging system, Today - authentication module, no issues",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U007"
+        ]
+      },
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U006",
+          "U001",
+          "U003"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755276451.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "Standup: Finished database optimization, starting search functionality today.",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755276571.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "Morning all! \u2615 Wrapped up security audit yesterday. Moving on to search functionality today. No blockers!",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "rocket",
+        "count": 3,
+        "users": [
+          "U006",
+          "U001"
+        ]
+      },
+      {
+        "name": "thumbsup",
+        "count": 1,
+        "users": [
+          "U002",
+          "U001",
+          "U004"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U005",
+          "U008"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755285631.221349",
+    "user": "U001",
+    "user_info": {
+      "name": "Sarah Chen"
+    },
+    "text": "FYI: analytics dashboard deployment scheduled for tomorrow",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755285991.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@Rachel Green your solution for user profile is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U008"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 3,
+        "users": [
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755287251.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "@Tom Wilson your solution for export functionality is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "star",
+        "count": 1,
+        "users": [
+          "U003",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755291571.221349",
+    "user": "U007",
+    "user_info": {
+      "name": "Rachel Green"
+    },
+    "text": "@Alex Kumar can you review search feature when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755294331.221349",
+    "user": "U003",
+    "user_info": {
+      "name": "Emma Watson"
+    },
+    "text": "FYI @David Lee, I've updated analytics dashboard based on feedback",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": [
+      {
+        "name": "clap",
+        "count": 2,
+        "users": [
+          "U001",
+          "U007"
+        ]
+      },
+      {
+        "name": "fire",
+        "count": 4,
+        "users": [
+          "U008",
+          "U005"
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "1755296431.221349",
+    "user": "U002",
+    "user_info": {
+      "name": "Mike Rodriguez"
+    },
+    "text": "@Sarah Chen can you review mobile app when you get a chance?",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755298531.221349",
+    "user": "U006",
+    "user_info": {
+      "name": "Tom Wilson"
+    },
+    "text": "@Mike Rodriguez the user profile is ready for testing",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755299251.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "@Rachel Green your solution for reporting module is brilliant! \ud83c\udf89",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755303211.221349",
+    "user": "U005",
+    "user_info": {
+      "name": "Lisa Park"
+    },
+    "text": "Finally solved that security vulnerability! Feels good \ud83d\ude04",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755304111.221349",
+    "user": "U008",
+    "user_info": {
+      "name": "David Lee"
+    },
+    "text": "Great work on analytics dashboard @Tom Wilson! The implementation looks solid \ud83d\udcaa",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  },
+  {
+    "ts": "1755314731.221349",
+    "user": "U004",
+    "user_info": {
+      "name": "Alex Kumar"
+    },
+    "text": "Finally heading home. error handling will have to wait",
+    "channel": "C_TEST_BUILDATHON",
+    "type": "message",
+    "subtype": null,
+    "thread_ts": null,
+    "reactions": []
+  }
+]

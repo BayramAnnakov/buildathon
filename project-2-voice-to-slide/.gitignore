@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+
+# Audio test files
+*.m4a
+*.mp3
+*.wav
+*.webm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+test_*.html
+test_*.js
+
+# Temp directories
+temp/
+tmp/
+
+# Node modules (if any)
+node_modules/
+package-lock.json

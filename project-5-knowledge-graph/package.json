@@ -1,0 +1,18 @@
+{
+  "name": "knowledge-graph-e2e-tests",
+  "version": "1.0.0",
+  "description": "End-to-end tests for Universal Knowledge Graph Builder",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:ui": "jest test_e2e.js --runInBand",
+    "analyze": "node analyze_ux.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "puppeteer": "^21.6.0"
+  },
+  "jest": {
+    "testTimeout": 120000,
+    "testEnvironment": "node"
+  }
+}
